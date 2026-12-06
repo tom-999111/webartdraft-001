@@ -1,0 +1,47 @@
+.audio-box {
+
+    width: 250px;
+    border: 3px solid gold;
+    border-radius: 120px;
+    background-color: gold;
+rotate: right;
+    animation: audio 10s infinite ease-in-out;
+}
+
+@keyframes audio {
+
+    from{transform: rotate(0deg)}
+    to {transform: rotate(360deg)}
+}
+audio {
+
+    width: 100%;
+
+}
+
+@keyframes rotate {
+
+    from{transform: rotate(0deg)}
+    to {transform: rotate(360deg)}
+}
+
+body {
+        background-image: url(Assets/Spider-Firework-Omiya-Japan.jpg);
+    }
+
+
+    .treasure-chest {
+
+    width: 0px;
+    border: 3px solid gold;
+    border-radius: 120px;
+    background-color: gold;
+rotate: left;
+    animation: audio 10s infinite ease-in-out;
+text-align: center;
+}
+
+h1 {
+    color: gold;
+    font-size: 900px;
+}

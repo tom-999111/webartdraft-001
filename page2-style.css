@@ -1,0 +1,70 @@
+body {
+    background-image: url(Assets/_Liesegang_banding__in_quartzose_sandstone_\(Upper_Paleozoic;_quarry_near_Crossville\,_Tennessee\,_USA\)_2_\(40280403530\).jpg);
+    background-repeat:repeat;
+}
+
+
+
+
+h1 {
+    text-align: center;
+    color: greens;
+}
+
+body {
+    color: white;
+}
+
+div {
+    color: white;
+}
+
+nav {
+
+    color: white;
+}
+.heading:hover {
+  font-size: 80px;
+
+}
+
+a { text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+a:link {
+
+  color: white;
+  text-decoration: none;  
+}
+
+
+
+a:visited {
+
+ color: blue;
+ text-decoration: none;
+
+}
+
+a:hover {
+
+ color: white;
+ text-decoration: none;
+
+}
+
+a:active {
+
+ color: white;
+ text-decoration: none;   
+}
+
+h2 {
+    color: black;
+    background-color: white;
+}
+
+.video-box {
+
+    animation: move 0.5s ease-in-out;
+}

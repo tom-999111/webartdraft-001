@@ -1,0 +1,29 @@
+body { font-family: Arial, sans-serif; }
+.title { font-size: 2rem; }
+#lead { color: #444; }
+a { text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+
+@keyframes audio {
+
+    from{transform: rotate(0deg)}
+    to {transform: rotate(360deg)}
+}
+audio {
+
+    width: 100%;
+
+}
+
+@keyframes rotate {
+
+    from{transform: rotate(0deg)}
+    to {transform: rotate(360deg)}
+}
+
+p {
+
+    color: tomato;
+    
+}
