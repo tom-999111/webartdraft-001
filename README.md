@@ -6,6 +6,14 @@
 
 -https://docs.google.com/presentation/d/1yHRWNQnuqlzvi8xNKuMlvWdrv2UCmqzasTLEN7AwAh0/edit?usp=sharing
 
+**Context and Summary of Case Studies:**
+
+For my project I followed the theorists Ted Nelson in order to create hypertext within my webpages for connected networking which was created by ARPANET (1990s), and connected media sites by Wendy Hall. As the internet is a infrastructure of connected systems I have linked various pages with diverse digital content and opportunity. However, the type of website I created was HTML and CSS, inwhich HTML was created by Tim Berners Lee from his "Information Management: A Proposal". 
+
+CSS allowed me to visually connect my content via personalisation creating my own online 'aesthetic'. By exploring disruption I enjoyed the enginity of ideas which is why I chose Petra Cortright (2012)for my main inspiration. Her work is more about the journey rather than the outcome with her multiple GIFs creating an artwork of itself and her welcome page being not disruptive but incentivised by her cat and mouse arrow direction. So I mimicked this layout with lots of GIFs and meme culture for disruptive sound, which she doesn't but I wanted to maximise this concept in my own way.
+
+I chose 'Art Meets Radical Openness' (2020) as it has lots of animations of the background and has a storyline which I wanted to display within mine as the mini adventure and quest to find the treasure chest through trials and challenges a bit like, a video game with option links like them. However, not inherently.
+
 **Functionality:**
 
 Functionality is limited from a non-linear perspective by having links that don't go to the next page with error codes to prove this. But from a volume and type of media point of view I have utilised Youtube videos, audio files, GIFs, pictures and GIMP to create my own images. By doing so I have animated them to become more visually appealing and less flat which no one wants realistically. Therefore, making a disturbance of the audiences journey through my web art webpage.
@@ -23,14 +31,6 @@ Functionality is limited from a non-linear perspective by having links that don'
  Additionally other spacing problems I had was when on the black page the blood kept on disappearing when I was moving the elements around and couldn't get it back even how hard I tried.
 
  I found it hard to link in the beginning as well with making the text "The House of Chaos" bigger when you clicked it and not showing the text-decoration command to make it less visible, because that makes it easy to navigate which I don't want at all. 
-
-**Context and Summary of Case Studies:**
-
-For my project I followed the theorists Ted Nelson in order to create hypertext within my webpages for connected networking which was create by ARPANET 1990s and connected media sites by Wendy Hall. As the internet is a infrastructure of connected systems I have linked various pages with diverse digital content and opportunity. However, the type of website I created was HTML and CSS, inwhich HTML was created by Tim Berners Lee from his "Information Management: A Proposal". 
-
-CSS allowed me to visually connect my content via personalisation creating my own online 'aesthetic'. By exploring disruption I enjoyed the enginity of ideas which is why I chose Petra Cortright (2012)for my main inspiration. Her work is more about the journey rather than the outcome with her multiple GIFs creating an artwork of itself and her welcome page being not disruptive but incentivised by her cat and mouse arrow direction. So I mimicked this layout with lots of GIFs and meme culture for disruptive sound, which she doesn't but I wanted to maximise this concept in my own way.
-
-I chose 'Art Meets Radical Openness' (2020) as it has lots of animations of the background and has a storyline which I wanted to display within mine as the mini adventure and quest to find the treasure chest through trials and challenges a bit like, a video game with option links like them. However, not inherently.
 
 **Research Links I've Used:**
 
