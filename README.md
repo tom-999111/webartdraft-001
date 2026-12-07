@@ -8,7 +8,7 @@
 
 **Functionality:**
 
-Functionality is limited from a non-linear perspective by having links that don't go to the next page with error codes to prove this. But from a volume and type of media point of view I have utilised youtube videos, audio files, GIFs, pictures and GIMP to create my own images. By doing so I have animated them to become more visually appealing and less flat which no one wants realistically. Therefore, making a disturbance of the audiences journey through my web art webpage.
+Functionality is limited from a non-linear perspective by having links that don't go to the next page with error codes to prove this. But from a volume and type of media point of view I have utilised Youtube videos, audio files, GIFs, pictures and GIMP to create my own images. By doing so I have animated them to become more visually appealing and less flat which no one wants realistically. Therefore, making a disturbance of the audiences journey through my web art webpage.
 
  **Challenges Encountered:**
 
