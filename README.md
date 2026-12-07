@@ -62,7 +62,7 @@ Stallabrass, Julian. “THE AESTHETICS OF NET.ART.” Qui Parle, vol. 14, no. 1,
 
 **If I Had More Time:**
 
-If I had more time and resources to fully develop my concept and if I run out of time would be to have lots of error pages to click on at every page so it's more challenging and frustrating to pass through. Additionally making all of the content 100% my own but that would take a lot longer because I would have to learn and sculpt all of the GIFs and I'm not capable of doing that yet.
+If I had more time and resources to fully develop my concept and if I run out of time would be to have lots of error pages to click on at every page so it's more challenging and frustrating to pass through. Additionally making all of the content, however most of it is my own but that would take a lot longer because I would have to learn and sculpt all of the content and I'm not capable of doing that yet.
 
 ______________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 
